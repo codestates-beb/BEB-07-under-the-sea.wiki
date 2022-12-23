@@ -1,1 +1,1 @@
-<h2 align='center'> stack </h2>
+<h2> stack </h2>
